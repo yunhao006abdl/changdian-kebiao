@@ -1,4 +1,4 @@
-# 长电课表 1.8.1（build 102）
+# 长电课表 1.8.1（build 103）
 
 长春电子科技学院课程表助手（newclass 适配版）。
 
@@ -6,18 +6,20 @@
 
 ## 下载
 
-最新安装包：**1.8.1 · build 102 · 77,631,369 字节**
+最新安装包：**1.8.1 · build 103 · 77,631,417 字节**
 
-- [GitHub Release APK（推荐）](https://github.com/yunhao006abdl/changdian-kebiao/releases/latest/download/changdian-kebiao.apk)
-- [国内镜像](https://gh-proxy.org/https://github.com/yunhao006abdl/changdian-kebiao/releases/latest/download/changdian-kebiao.apk)
+- [GitHub Release APK（推荐）](https://github.com/yunhao006abdl/changdian-kebiao/releases/download/latest/changdian-kebiao.apk)
+- [国内镜像](https://gh-proxy.org/https://github.com/yunhao006abdl/changdian-kebiao/releases/download/latest/changdian-kebiao.apk)
 - [固定版本 APK](https://github.com/yunhao006abdl/changdian-kebiao/releases/download/v1.8.1/changdian-kebiao-1.8.1.apk)
 - [全部版本和更新说明](https://github.com/yunhao006abdl/changdian-kebiao/releases)
 
+Releases 中有 `latest`（应用内自动更新通道）和 `v1.8.1`（固定版本下载）两个 1.8.1 发布条目，安装包内容相同。
+
 安装包 SHA-256：
 
-`3d818a62916c637185760743eccdbaa823846298ed3cb8d095fca40742f849d4`
+`57306eefe2830db90aa3b60fa7b4dde503c1593d176bf7353a4fdd5c673581ff`
 
-校验文件：[SHA256SUMS](https://github.com/yunhao006abdl/changdian-kebiao/releases/latest/download/SHA256SUMS)。下载后可用任意 SHA-256 工具核对，值一致再安装。
+校验文件：[SHA256SUMS](https://github.com/yunhao006abdl/changdian-kebiao/releases/download/latest/SHA256SUMS)。下载后可用任意 SHA-256 工具核对，值一致再安装。
 
 ## 为什么安装时提示“不是官方应用/官网”？
 
@@ -33,7 +35,7 @@
 1. 允许浏览器或文件管理器安装未知来源应用。
 2. 下载 APK，建议先核对 SHA-256。
 3. 安装时若系统提示未经验证，请在核对校验值后选择继续安装。
-4. **旧版一次性升级**：build 102 之前的旧包仍指向原项目的更新地址，不会自动发现本仓库的新版。请手动安装一次本页面的 1.8.1 build 102；从 build 102 起，应用内“检查更新”才会改为读取本仓库。
+4. **旧版一次性升级**：build 103 之前的旧包（包括 build 102 的更新地址问题）不会自动发现本版本。请手动安装一次本页面的 1.8.1 build 103；从 build 103 起，应用内“检查更新”才会稳定读取本仓库的 `latest` 更新通道。
 5. 如果覆盖安装时提示签名不一致，请**不要卸载旧版**，以免丢失本机数据；先确认新旧包是否来自同一发布渠道。
 
 本仓库此前由同一构建环境发布的 1.8.1 旧包可直接覆盖安装。不要安装来路不明的“破解版”“官网版”。
@@ -43,6 +45,7 @@
 - 修复部分手机登录教务时反复提示账号或密码错误的问题；自动后台同步不再尝试自动登录，登录失败时会保留当前课表。
 - 移除所有宿舍电量、电费功能、相关页面、后台刷新、报告内容和桌面组件；不再提供含电量的“校园综合”组件。
 - 应用内“检查更新”改为读取本项目的 GitHub Release，不再跳转旧官网；更新安装包会校验 SHA-256、包名、版本和签名。
+- 修复 build 102 更新地址在部分镜像上只返回重定向、导致“检查更新”失败的问题；更新通道固定为 `latest`。
 - 应用内更新弹窗会显示 SHA-256，并注明“个人维护版，非学校官方应用”；设置中新增“版本来源”说明。
 
 ## 主要功能
